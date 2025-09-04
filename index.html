@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🎬 Minha Netflix de Filmes e Séries</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🎬 Minha Netflix</h1>
+  </header>
+
+  <main>
+    <!-- Formulário -->
+    <section class="form-section">
+      <h2>Adicionar Filme/Série</h2>
+      <form id="addForm">
+        <input type="text" id="titulo" placeholder="Título" required>
+        <input type="text" id="genero" placeholder="Gênero" required>
+        <input type="number" id="ano" placeholder="Ano" required>
+        <button type="submit">Adicionar</button>
+      </form>
+    </section>
+
+    <!-- Lista -->
+    <section class="list-section">
+      <h2>Minha Lista</h2>
+      <div id="status"></div>
+      <div id="lista" class="carousel"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
